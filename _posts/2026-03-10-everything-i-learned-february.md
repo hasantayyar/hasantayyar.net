@@ -3,6 +3,8 @@ layout: post
 title:  "February '26 - Everything I Learned" 
 date:   2026-03-10 09:30:00
 categories: EIL 
+tags:
+  - Everything I learned
 ---
 
 

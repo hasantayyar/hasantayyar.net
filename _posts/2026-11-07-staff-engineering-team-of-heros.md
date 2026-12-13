@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "[note] team of hereos" 
+title:  "Team of hereos - on engineering teams" 
 date:   2026-11-07 10:00:00
 categories: [notes, opinion]
 ---
@@ -38,4 +38,4 @@ There’s a difference between handing someone over a task and giving them autho
 If I ask an engineer to take ownership of a decision, they require the context to evaluate the options, the support to take action, and the opportunity to learn from the results.
 They may choose differently than I would. If their choice is feasible, I should be willing to back it.
 
-That’s what I mean by a team of heroes. The people closest to the work should have a real say in how it’s done. As a Staff Engineer, I want to use the authority I’ve earned to help more people exercise theirs.
+That’s what I mean by a team of heroes. The people closest to the work should have a real say in how it’s done.

@@ -1,8 +1,8 @@
 ---
 layout: post
-title:  "Notes: The Cost of City Transformation"
+title:  "The Cost of City Transformation"
 date:   2026-09-01 10:00:00
-categories: [notes, visual]
+categories: [notes, visual, opinion]
 ---
 
 I was born and raised in Imrahor, a valley neighborhood in Ankara that lived inside strange conflicted feelings. This entire neighborhood was abandoned, self built small houses, green, autonomous, forgotten yet so close to the historically bureaucratic and aristocratic center of the capital. A patch of wild area where wild birds stop by when I was a child. The neglect within walking distance of power.

@@ -3,6 +3,8 @@ layout: post
 title:  "May '26 - Everything I Learned" 
 date:   2026-06-01 09:30:00
 categories: EIL 
+tags:
+  - Everything I learned
 ---
 
 ## Zirkus Mond

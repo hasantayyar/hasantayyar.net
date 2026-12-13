@@ -3,6 +3,8 @@ layout: post
 title:  "September '26 - Everything I Learned"
 date:   2026-09-30 10:00:00
 categories: EIL
+tags:
+  - Everything I learned
 ---
 
 Previously: [EIL August '26](https://hasantayyar.net/eil/2026/08/30/everything-i-learned-august-2026/)

@@ -14,6 +14,8 @@ map:
   visual: visual
   project: project
   EIL: eil
+filter_labels:
+  EIL: Everything I learned
   paper: paper
   notes: note
   books: books

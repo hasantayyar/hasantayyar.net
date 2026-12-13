@@ -3,6 +3,8 @@ layout: post
 title:  "June '26 - Everything I Learned"
 date:   2026-07-01 09:30:00
 categories: EIL
+tags:
+  - Everything I learned
 ---
 
 Every month I share the things I leraned and remembered to write down somewhere. Here are the June notes.

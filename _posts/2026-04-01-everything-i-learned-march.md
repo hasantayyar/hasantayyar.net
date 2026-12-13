@@ -3,6 +3,8 @@ layout: post
 title:  "March '26 - Everything I Learned" 
 date:   2026-04-01 09:30:00
 categories: EIL 
+tags:
+  - Everything I learned
 ---
 
 I usually take notes and try to follow the slipbox technique for storing the new information that I find out interesting during a month.

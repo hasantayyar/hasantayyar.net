@@ -8,7 +8,7 @@
     {% if name != "" %}
       {% unless site.data.feed_protos.skip_in_filters contains name %}
         {% assign slug = name | slugify %}
-        {% assign filter_proto = site.data.feed_protos.map[name] | default: name | downcase %}
+        {% assign filter_proto = site.data.feed_protos.filter_labels[name] | default: site.data.feed_protos.map[name] | default: name | downcase %}
         <a class="feed-filter-link{% if page.category == name %} is-active{% endif %}" href="{{ site.baseurl }}/feed/category/{{ slug }}/">{{ filter_proto }}</a>
       {% endunless %}
     {% endif %}

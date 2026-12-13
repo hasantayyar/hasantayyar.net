@@ -3,6 +3,8 @@ layout: post
 title:  "April '26 - Everything I Learned" 
 date:   2026-05-01 09:30:00
 categories: EIL 
+tags:
+  - Everything I learned
 ---
 
 ### [Georg-von-Rauch-Haus](https://de.wikipedia.org/wiki/Georg-von-Rauch-Haus)
