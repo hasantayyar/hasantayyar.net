@@ -2,7 +2,7 @@
 layout: post
 title:  "[note] team of hereos" 
 date:   2026-11-07 10:00:00
-categories: notes
+categories: [notes, opinion]
 ---
 
 I was walking at Tempelhofer Feld, the old West Berlin airport, when I saw a manifesto on the community board. The title was “Space travel is a lie”. Multiple A4 copies of s one pager. No name, no signature. Not even a group name. Just a strong belief being manifested.
