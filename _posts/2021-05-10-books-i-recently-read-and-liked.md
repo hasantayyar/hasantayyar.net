@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "[books] SRE related books I recently read and liked" 
+title:  "SRE related books I recently read and liked"
 date:   2021-05-10 10:00:00
 categories: [books, notes]
 ---

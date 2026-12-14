@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "[book] Hegel readings" 
+title:  "Hegel readings"
 date:   2024-08-29 10:00:00
 categories: [books, notes]
 ---
