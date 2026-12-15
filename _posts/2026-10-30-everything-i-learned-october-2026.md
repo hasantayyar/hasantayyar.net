@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[EIL] Everything I Learned in October"
+title: "October '26 - Everything I Learned"
 date: 2026-10-30 10:00:00
 categories: EIL
 ---
