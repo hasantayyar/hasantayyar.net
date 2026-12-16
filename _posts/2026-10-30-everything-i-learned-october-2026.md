@@ -58,17 +58,17 @@ Something as short as this can produce a surprisingly good melody:
 
 Many of these compositions remind me of the old crack intros. I always found those tiny animations and electronic melodies quite impressive, especially considering how little space they occupied.
 
-I also created an account to experiment with my own compositions.
+I also created an account to experiment with my own compositions. [https://www.bytebeat.cloud/u/hasantayyar](https://www.bytebeat.cloud/u/hasantayyar).
 
-- [Dollchan Bytebeat](https://dollchan.net/bytebeat/)
-- [Bytebeat Cloud](https://www.bytebeat.cloud/)
-- [My Bytebeat experiments](https://www.bytebeat.cloud/u/hasantayyar)
+These are online services that you can render your bytebeat: [Dollchan Bytebeat](https://dollchan.net/bytebeat/), [Bytebeat Cloud](https://www.bytebeat.cloud/)
+
+More reading:
 - [Algorithmic symphonies from one line of code](https://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html)
-- [A great Bytebeat explanation](https://x.com/vvolhejn/status/2107473079353909493)
+- [A great Bytebeat explanation (my favourite)](https://x.com/vvolhejn/status/2107473079353909493)
 
 ## Some New Unicode Characters
 
-I discovered that Unicode contains thousands of ancient cuneiform characters, including numbers and punctuation.
+I discovered that Unicode contains thousands of ancient cuneiform characters, including numbers and punctuation. I was seeing them time to time but I was not aware they are almost fully in the table.
 
 Some of my favorites:
 
@@ -90,24 +90,18 @@ Probably closer to a senior scribe, but good enough for me.
 
 ## Indra OCR
 
-Probably the best OCR tool I have used so far.
-
-Indra is a surprisingly small OCR model with around one million parameters. Its developers claim it is 15 times faster than Tesseract on CPU while also being more accurate.
+Probably the best and fastest OCR tool I have used so far. Licensing allows personal usage.  Indra is a surprisingly small OCR model with around one million parameters. Its developers claim it is 15 times faster than Tesseract on CPU while also being more accurate (it gets faster).
 
 In my experiments, it was fast and worked surprisingly well with handwritten text. It also converts PDFs into nicely formatted Markdown.
 
-One thing to pay attention to is the licensing. The code is Apache 2.0 licensed, but the model weights have a modified OpenRAIL-M license with commercial usage restrictions.
+Pay attention to is the licensing. The code is **Apache 2.0** licensed, **but the model weights have a modified OpenRAIL-M license with commercial usage restrictions**.
 
 [Indra OCR on Hugging Face](https://huggingface.co/datalab-to/indra-ocr)
 
 ## A Language Model That Lives in 1930
 
-Talkie is a 13-billion-parameter language model trained on texts published before 1931.
+Talkie is a 13-billion-parameter language model trained on texts published before 1931. The creators of this modelrestricted its training material to historical texts. When you ask "Will the Nazi party win?" it would say that it's impossible because that was the conclusion people had back then.
 
-Rather than asking a modern language model to pretend it lives in the past, the researchers actually restricted its training material to historical texts.
-
-What interests me is not necessarily its knowledge of history, but how it reproduces the language, cultural assumptions and values of that period.
-
-An interesting experiment in creating a language model with a historically restricted worldview. Obviously, its answers should not be mistaken for authentic historical testimony.
+I am not interested in the knowledge of history, but how it reproduces the language, cultural assumptions and values of that period.
 
 [Talkie](https://talkie-lm.com/chat)
