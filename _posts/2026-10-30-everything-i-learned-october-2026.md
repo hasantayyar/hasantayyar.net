@@ -21,8 +21,9 @@ I also learned that a train station in Cambridge was decorated with a Rule 30 pa
 
 Read more:
 
-- [Rule 30 on Wolfram MathWorld](https://mathworld.wolfram.com/Rule30.html)
+- Rule 30 on Wolfram MathWorld: [mathworld.wolfram.com/Rule30.html](https://mathworld.wolfram.com/Rule30.html)
 - [Cambridge train station controversy](https://www.archdaily.com/872799/a-new-train-station-in-cambridge-has-sparked-controversy-among-mathematicians)
+- Visualizing the rule 30 with sound: [https://hasantayyar.net/assets/rule30/](https://hasantayyar.net/assets/rule30/)
 
 ## Ramon Llull, Zā’irja and the Mechanization of Thought
 
